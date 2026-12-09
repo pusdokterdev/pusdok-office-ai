@@ -17,7 +17,7 @@ you can see them and set colours.
 | Type | Select | Field note, Journal, Article, Doc |
 | Data Level | Select | **(create now)** `1 Public`, `2 Internal`, `3 Restricted`. New items start at `3 Restricted`. |
 | Name permission | Select | **(create now)** `Not asked`, `Allowed`, `Use codes` |
-| Tags | Multi-select | Your fixed list of 20 to 30 tags. Claude may only choose from it. |
+| Tags | Multi-select | Fixed list in 5 groups (Perencanaan, Kegiatan, Laporan, Produk, Sasaran), each with its own "...Lainnya" fallback tag. The full list is in `prompts/inbox.md`. Claude may only choose from it. |
 | Abstract | Text | 5 bullets, filled by Claude |
 | Processed | Checkbox | Claude ticks it after tagging |
 | Captured at | Date | Set by the relay |
@@ -30,7 +30,7 @@ The extracted text of a note, page or file is in the page body, not in a propert
 | Property | Type | Notes |
 | --- | --- | --- |
 | Task | Title | |
-| Type | Select | Weekly brief, KAK-TOR, Policy brief, Nota Dinas, Feature, PPT, Question, Other |
+| Type | Select | Weekly brief, KAK-TOR, Policy brief, Nota Dinas, Feature, PPT, Question, Laporan Atensi, Other |
 | Assigned role(s) | Multi-select | Manager, Planner, Researcher, Admin, Journalist+Editor, Media, IT Expert |
 | Status | **Select** | **(create now)** New, Plan ready, Go, In progress, Gate 1, Name gate, Awaiting Boss, Revise, Approved, Archived. Use a Select, not Notion's built-in Status type. |
 | Due | Date | |
@@ -47,7 +47,7 @@ Add a board view grouped by Status. That is your office view.
 | Property | Type |
 | --- | --- |
 | Title | Title |
-| Document type | Select |
+| Document type | Select (Weekly brief, KAK-TOR, Policy brief, Nota Dinas, Feature, PPT, Laporan Atensi, Other) |
 | Date | Date |
 | Doc link | URL |
 | Related task | URL |
@@ -80,7 +80,7 @@ The relay does not touch this database. Claude does.
 | Property | Type | Notes |
 | --- | --- | --- |
 | Topic | Title | |
-| Segment | Select | Rehabilitasi, Reintegrasi, Kebijakan, Intel Lapangan, Kajian |
+| Segment | Select | Perencanaan, Kegiatan, Laporan, Produk, Sasaran (the same 5 groups as the Inbox tags) |
 | Related | Relation | To this same database |
 | Sources | Relation | To Inbox |
 | Mind map | Text | Optional, Mermaid code |
