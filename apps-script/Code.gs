@@ -126,7 +126,9 @@ function doGet() {
 }
 
 function doPost(e) {
-  const out = ContentService.createTextOutput('ok');
+  // HtmlService, not ContentService: ContentService answers with a 302 redirect,
+  // which Telegram counts as a failed delivery and keeps re-sending.
+  const out = HtmlService.createHtmlOutput('ok');
   try {
     const key = e && e.parameter ? e.parameter.key : '';
     if (!key || key !== getProp_('WEBHOOK_SECRET')) return out; // wrong key: say nothing
