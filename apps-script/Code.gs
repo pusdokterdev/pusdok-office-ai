@@ -221,8 +221,9 @@ function saveNote_(text) {
     link = text;
   }
   const created = createPage_(getProp_('DB_INBOX'), inboxProps_(title, 'Telegram', type, link), textToBlocks_(body));
-  logEvent_('Admin', 'Admin', title, 'captured', 'inbox');
-  tgSend_('Saved ✓ ' + firstLine_(title, 60) + '\n' + created.url);
+  // No title in the log or the reply: a note's first line can hold a participant name.
+  logEvent_('Admin', 'Admin', 'inbox item', 'captured', isLink ? 'link' : 'note');
+  tgSend_('Saved ✓ to Inbox (' + type + ')\n' + created.url);
 }
 
 function pickTelegramFile_(msg) {
@@ -268,8 +269,9 @@ function handleFile_(msg) {
   const body = [caption, note, text].filter(Boolean).join('\n\n');
   const type = f.kind === 'voice' ? 'Field note' : 'Doc';
   const created = createPage_(getProp_('DB_INBOX'), inboxProps_(title, 'Upload', type, file.getUrl()), textToBlocks_(body));
-  logEvent_('Admin', 'Admin', title, 'captured', 'file saved to Drive');
-  tgSend_('Saved ✓ ' + firstLine_(title, 60) + (note ? '\n' + note : '') + '\n' + created.url);
+  // No title in the log or the reply: a caption can hold a participant name.
+  logEvent_('Admin', 'Admin', 'inbox item', 'captured', 'file saved to Drive');
+  tgSend_('Saved ✓ to Inbox (' + type + ')' + (note ? '\n' + note : '') + '\n' + created.url);
 }
 
 function createTask_(text, type) {
