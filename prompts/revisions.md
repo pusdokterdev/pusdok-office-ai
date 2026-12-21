@@ -2,9 +2,11 @@
 
 Use the Notion connector, in the AI Office workspace. Follow `docs/status-flow.md`.
 
-Find tasks with Status **Revise**. Work on at most 3 per run.
+Find tasks with Status **Revise**, and tasks of Type **Weekly brief** with Status **Go**. Work on at most 3 per run.
 
-For each:
+For a Weekly brief at **Go** (the Boss has just decided Gate 1 or the name gate), do not wait for next Thursday: follow `prompts/weekly-brief.md`, section "Status = Go", steps 4 to 8, then continue with the next task.
+
+For a task at **Revise**:
 
 1. Read `Boss feedback` and the notes at the bottom of the page body ("Boss feedback (date): ...").
 2. Load only the skill of the role that wrote the deliverable (for a weekly brief: editorial-feature).
