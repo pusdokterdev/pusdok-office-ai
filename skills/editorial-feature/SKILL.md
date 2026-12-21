@@ -48,8 +48,12 @@ jangan menciptakannya: pilih teras lain atau tandai kekurangannya.
    ada, pakai teras ringkasan, kontras atau pasak.
 4. **Tulis draf** mengikuti struktur Final di bawah.
 5. **Sunting sendiri** dengan daftar periksa dan daftar larangan di bawah. Bila skill
-   humanizer-indonesia tersedia, terapkan pada draf akhir tanpa mengubah satu pun fakta,
-   angka atau kutipan.
+   humanizer-indonesia tersedia, jalankan Langkah 5b sampai 5d-nya pada draf akhir (kalke,
+   personifikasi dan diksi kolokial, pembuka kalimat monoton, kalimat pendek lepas), dengan
+   register `semiformal`, tanpa preset suara, tanpa kata ganti orang pertama. Bandingkan
+   draf sebelum dan sesudah: angka, tanggal, kutipan, kode peserta, penanda `[CEK FAKTA]`
+   dan susunan heading harus sama persis. Yang boleh berubah hanya kata dan susunan
+   kalimat. Bila skill itu tidak tersedia, pakai bagian Gaya bahasa di bawah.
 6. **Tulis ke halaman tugas**: heading `Catatan editorial` lebih dulu, lalu `Final` sebagai
    bagian terakhir halaman.
 
@@ -66,8 +70,10 @@ Heading 2 `Catatan editorial`, berisi daftar singkat:
 
 ### Final (bagian terakhir, inilah yang diterbitkan)
 
-Relay menyalin bagian ini ke Google Doc. Relay berhenti pada heading yang setara atau lebih
-tinggi dari heading Final, dan hanya menyalin teks polos. Karena itu:
+Relay menyalin bagian ini ke Google Doc. Relay mulai dari heading Final terakhir dan menyalin
+sampai akhir halaman, kecuali bila bertemu heading bernama persis Changelog, Plan, Outside
+sources, Catatan editorial atau Blocked, atau paragraf yang diawali "Boss feedback (".
+Tingkat heading tidak menentukan, tetapi hanya teks polos yang disalin. Karena itu:
 
 - `Final` **wajib Heading 1**. Judul tulisan Heading 2, subjudul bagian Heading 3.
 - Hanya heading, paragraf, dan daftar bullet atau bernomor. Tanpa tabel, tanpa blok
@@ -163,6 +169,25 @@ pengulangan atau latar umum.
 - Satu istilah untuk satu hal sepanjang tulisan. Istilah resmi lembaga dipakai sebagaimana
   adanya (WNI terasosiasi FTF, before/at/after border, Satgaswil).
 - Tidak memakai em dash (—). Gunakan koma, titik dua, atau tanda kurung.
+- Konjungsi syarat ditulis *jika*, bukan *bila*. Verba pasif dengan pelaku memakai *oleh*.
+- Lembaga dan benda mati tidak punya watak. "Sistem itu cerewet" atau "angka itu berbicara"
+  diganti perilaku yang terukur. Metafora baku (gradien lenyap, kurva mendatar) boleh.
+- Tidak ada penyangkalan antisipatif ("Ini bukan berarti ...", "bukan X, melainkan Y" di
+  ujung kalimat). Tulis fakta yang benar sebagai kalimat biasa, dengan angka bila ada.
+- Kalimat pembuka paragraf membawa fakta, bukan pengumuman topik. "Kerangkanya menguat
+  dari beberapa arah." atau "Catatan lapangan datang dari tahap terakhir." digabung dengan
+  fakta pertama paragraf. Ujinya: hapus kalimat itu; bila tidak ada informasi yang hilang,
+  gabungkan.
+- Hitung butir setiap daftar. Daftar tepat tiga butir dibiarkan hanya bila ketiganya
+  membawa informasi yang berbeda; deret lima butir atau lebih yang memang urutan baku
+  (tahapan penanganan, anggota tim) boleh.
+- Kalimat pendek lepas (tujuh kata ke bawah, tanpa penghubung, bukan penutup paragraf)
+  diberi penghubung atau digabung dengan kalimat sesudahnya.
+- Jangan menambah apa pun demi terdengar manusiawi: tidak ada "saya", pengalaman, reaksi,
+  opini, angka atau kutipan yang tidak ada di bahan, dan tidak ada fragmen kalimat untuk
+  ritme. Penyuntingan boleh mengurangi dan mempertajam, tidak boleh menciptakan.
+- Bila ragu apakah sebuah kalimat membawa fakta dari bahan, tandai dengan `[CEK FAKTA]`,
+  jangan dihaluskan.
 
 ### Daftar larangan
 
@@ -179,6 +204,12 @@ Ungkapan berikut langsung mengurangi bobot tulisan. Ganti dengan pernyataan yang
   "menavigasi", "mengungkap", "menjadi kunci", triplet kata sifat ("terukur, terarah, dan
   berkelanjutan"), pertanyaan retoris berantai, penutup yang dimulai "Pada akhirnya".
 - Bentuk laporan: daftar isi, dasar hukum, sambutan, rekap kegiatan per tanggal tanpa makna.
+- Pembuka kalimat yang hanya mengumumkan: "Pertanyaannya sederhana.", "Mari kita lihat.",
+  "Perhatikan bahwa", "Konsekuensinya,", "Di situlah ... yang sebenarnya.", "Angka ini
+  menunjukkan bahwa". Penutup berupa aforisme atau paralelisme retoris.
+- Kalke dari bahasa Inggris: "menghormati batas", "teknologi pemungkin", "menghapus limbah"
+  (*eliminate*), "Tulisan ini membahas" untuk dokumen sebagai pelaku, istilah Inggris
+  telanjang tanpa padanan.
 
 ## Mode percakapan
 
@@ -197,6 +228,9 @@ dan catatan verifikasi. Aturan nama, data dan larangan tetap berlaku.
 - [ ] Catatan untuk Pimpinan 3 sampai 5 bullet, tanpa fakta baru.
 - [ ] Nama, anak dan lokasi mengikuti aturan; Data Level tidak turun; Gate 1 dihormati.
 - [ ] Tidak ada ungkapan dari daftar larangan, tidak ada em dash.
+- [ ] Nol penyangkalan antisipatif; tiap pembuka paragraf membawa fakta; kalimat pendek
+      lepas dan daftar tiga butir sudah diperiksa satu per satu.
+- [ ] Tidak ada yang ditambahkan demi kesan manusiawi: tanpa "saya", pengalaman, atau fakta baru.
 - [ ] Final adalah Heading 1 dan bagian terakhir halaman; judul H2, subjudul H3; tanpa tabel.
 - [ ] Semua penanda terdaftar di Catatan editorial.
 - [ ] Panjang teras sampai penutup 700 sampai 1.100 kata (atau lebih pendek bila bahan tipis).
