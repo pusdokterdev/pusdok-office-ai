@@ -54,6 +54,21 @@ function runTests() {
   assertEq_('last Final wins', extractFinal_([
     { type: 'h1', text: 'Final' }, { type: 'p', text: 'lama' }, { type: 'h1', text: 'Final (v2)' }, { type: 'p', text: 'baru' },
   ]), [{ type: 'p', text: 'baru' }], f);
+  assertEq_('final at H2 with H2 headline', extractFinal_([
+    { type: 'h2', text: 'Final' }, { type: 'h2', text: 'Judul' }, { type: 'p', text: 'isi' }, { type: 'h3', text: 'Bagian' },
+  ]), [{ type: 'h2', text: 'Judul' }, { type: 'p', text: 'isi' }, { type: 'h3', text: 'Bagian' }], f);
+  assertEq_('changelog after final is cut', extractFinal_([
+    { type: 'h1', text: 'Final' }, { type: 'p', text: 'isi' }, { type: 'h2', text: 'Changelog' }, { type: 'p', text: 'v2' },
+  ]), [{ type: 'p', text: 'isi' }], f);
+  assertEq_('boss feedback paragraph is cut', extractFinal_([
+    { type: 'h1', text: 'Final' }, { type: 'p', text: 'isi' }, { type: 'p', text: 'Boss feedback (21 Dec 2026 10:00): ubah lead' },
+  ]), [{ type: 'p', text: 'isi' }], f);
+  assertEq_('plan-like section name inside final is kept', extractFinal_([
+    { type: 'h1', text: 'Final' }, { type: 'h3', text: 'Plan ke depan' }, { type: 'p', text: 'isi' },
+  ]), [{ type: 'h3', text: 'Plan ke depan' }, { type: 'p', text: 'isi' }], f);
+  assertEq_('finalProblem ok', finalProblem_([{ type: 'h1', text: 'Final' }, { type: 'p', text: 'isi' }]), '', f);
+  assertEq_('finalProblem missing', finalProblem_([{ type: 'p', text: 'x' }]), 'no "Final" heading', f);
+  assertEq_('finalProblem empty', finalProblem_([{ type: 'h1', text: 'Final' }, { type: 'h2', text: 'Changelog' }, { type: 'p', text: 'x' }]), 'the "Final" section is empty', f);
 
   // misc
   assertEq_('mime guess pdf', guessMime_('laporan.PDF', 'application/octet-stream'), 'application/pdf', f);
