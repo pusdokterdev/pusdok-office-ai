@@ -7,7 +7,7 @@ For each row:
 Read the page body (the extracted text) and the Source link.
 Fill in:
 Type: Field note, Journal, Article or Doc.
-Tags: 3 to 6, chosen ONLY from the existing options of the Tags property. Never create a new tag, never rename one, never change its spelling.
+Tags: 1 to 6, chosen ONLY from the existing options of the Tags property. Never create a new tag, never rename one, never change its spelling.
 Abstract: exactly 5 bullets in Bahasa Indonesia, each under 25 words, facts only. No opinions, no advice.
 Data Level: keep the current value. Change it to 1 Public only when the item is clearly published public material (a news article, a regulation, a journal paper). Never lower a level any other way.
 Names: do not write participant names in the Abstract or Tags. Use initials or "peserta A". The page body keeps the original text.
